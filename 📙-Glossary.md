@@ -1,19 +1,19 @@
 Below are a list of terms we use to describe our platform. The Discord or Guilded equivalent, where appropriate, will be provided for comparison.
 
 ## Campsite
-Discord equivalent: Server
+Discord equivalent: Server<br/>
 Guilded equivalent: Guild
 
 A community space hosted within Campground. Contains information about the Campsite in a Bulletin Board, manages Camper membership, and allows for the creation of Bonfires.
 
 ## Bulletin Board
-Discord Equivalent: None
+Discord Equivalent: None<br/>
 Guilded Equivalent: Server Overview
 
 Stores information about the server and provides a space for administrative communication, such as announcements, activity, and getting started pages.
 
 ## Bonfire
-Discord Equivalent: None
+Discord Equivalent: None<br/>
 Guilded Equivalent: Groups
 
 Bonfires allow for organizing Tents into managed categories. A Bonfire has its own icon, name, and descriptor with a listing of Tents (optionally grouped by category similar to Discord server categories).
