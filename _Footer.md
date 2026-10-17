@@ -1,0 +1,1 @@
+Documentation &copy; Project Campground 2026; Published under CC-BY-SA 4.0
